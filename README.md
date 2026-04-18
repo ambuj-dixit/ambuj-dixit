@@ -81,7 +81,7 @@ Problem Solving        ████████░░ 80%
 
 ## 🏆 ACHIEVEMENTS
 
-* 🥇 Hackathon Winner (2×)
+* 🥇 Hackathon Winner (3×)
 * Built scalable real-world projects
 * Continuous engineering improvement
 

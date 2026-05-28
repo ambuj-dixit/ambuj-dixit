@@ -1,4 +1,4 @@
-````md
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2500&pause=600&color=00F5FF&center=true&vCenter=true&width=900&lines=Ambuj+Dixit;Frontend+%26+React+Native+Developer;Building+Scalable+Web+%26+Mobile+Apps;Clean+Code+%7C+Performance+%7C+UI%2FUX" />
 </p>

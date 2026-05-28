@@ -1,5 +1,6 @@
+````md
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2500&pause=600&color=00F5FF&center=true&vCenter=true&width=900&lines=Ambuj+Dixit;Frontend+Engineer;Building+Scalable+UI+Systems;Performance+%7C+Clean+Code+%7C+Future+Ready" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2500&pause=600&color=00F5FF&center=true&vCenter=true&width=900&lines=Ambuj+Dixit;Frontend+%26+React+Native+Developer;Building+Scalable+Web+%26+Mobile+Apps;Clean+Code+%7C+Performance+%7C+UI%2FUX" />
 </p>
 
 <p align="center">
@@ -16,41 +17,56 @@
 
 ## ⚡ SYSTEM INITIALIZATION
 
-```yaml id="sys001"
+```yaml
 name: Ambuj Dixit
-role: Frontend Engineer
+role: Frontend & React Native Developer
 status: Active
-architecture: Scalable UI Systems
-focus:
-  - Performance Optimization
-  - Clean Component Architecture
-  - Maintainable Codebases
-```
+specialization:
+  - Web Development
+  - Cross-Platform App Development
+  - Scalable UI Systems
+````
 
 ---
 
 ## 🧠 TECH MATRIX
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,tailwind,vite,cpp,c,python,git,github,vscode&perline=5" />
+  <img src="https://skillicons.dev/icons?i=js,react,reactnative,tailwind,nodejs,mysql,cpp,c,python,git,github,vscode,androidstudio&perline=6" />
 </p>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-```diff id="proj001"
-+ College Website System
-  → Admin Panel + Dynamic Data Rendering
-  → PHP + SQL + JS Architecture
+```diff
++ Kodex IT Solutions (Live Client Project)
+  → Responsive Business Website
+  → Deployment + Domain Integration
 
-+ Tic Tac Toe Engine
-  → AI + Multiplayer Modes
-  → State Management + Score Tracking
++ Sunbird Education Centre
+  → Live Client Website System
+  → Mobile Responsive UI
 
-+ Stopwatch System
-  → High Precision Timer
-  → Optimized DOM Rendering
++ Rural Health Connect
+  → Telemedicine Platform
+  → React + Firebase + PWA
+```
+
+---
+
+## 📱 CURRENT EXPERIENCE
+
+```yaml
+role: React Native Frontend App Developer Intern
+platforms:
+  - Android
+  - iOS
+focus:
+  - UI Development
+  - API Integration
+  - Reusable Components
+  - App Optimization
 ```
 
 ---
@@ -70,20 +86,21 @@ focus:
 
 ## 🧠 PERFORMANCE CORE
 
-```text id="perf001"
-Rendering Efficiency   ██████████ 90%
-Code Scalability       █████████░ 85%
-System Design          █████████░ 85%
-Problem Solving        ████████░░ 80%
+```text
+Frontend Development    ██████████ 95%
+React Native Apps       █████████░ 88%
+UI/UX Engineering       █████████░ 90%
+Problem Solving         ████████░░ 85%
 ```
 
 ---
 
 ## 🏆 ACHIEVEMENTS
 
-* 🥇 Hackathon Winner (3×)
-* Built scalable real-world projects
-* Continuous engineering improvement
+* 🥈 1st Runner-Up in National-Level Hackathons
+* 🏆 Winner in Tech Idea & Innovation Competitions
+* 🚀 Built and deployed real-world client projects
+* 📱 Developing Android & iOS applications with React Native
 
 ---
 
@@ -106,3 +123,4 @@ Problem Solving        ████████░░ 80%
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0f172a&height=120&section=footer" />
 </p>
+```

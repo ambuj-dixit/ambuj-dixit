@@ -1,126 +1,159 @@
+# <p align="center">Hi 👋, I'm Ambuj Dixit</p>
+
+<h3 align="center">
+Frontend & React Native Developer from India
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2500&pause=600&color=00F5FF&center=true&vCenter=true&width=900&lines=Ambuj+Dixit;Frontend+%26+React+Native+Developer;Building+Scalable+Web+%26+Mobile+Apps;Clean+Code+%7C+Performance+%7C+UI%2FUX" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:020617&height=120&section=header" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/ambuj-dixit?style=for-the-badge&color=020617&labelColor=000000" />
-  <img src="https://img.shields.io/github/stars/ambuj-dixit?style=for-the-badge&color=020617&labelColor=000000" />
-  <img src="https://komarev.com/ghpvc/?username=ambuj-dixit&style=for-the-badge&color=020617" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=2500&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Frontend+Developer;React+Native+Developer;Building+Modern+Web+%26+Mobile+Applications;Clean+Code+%7C+Performance+%7C+UI%2FUX" />
 </p>
 
 ---
 
-## ⚡ SYSTEM INITIALIZATION
+# 💫 About Me
 
-```yaml
-name: Ambuj Dixit
-role: Frontend & React Native Developer
-status: Active
-specialization:
-  - Web Development
-  - Cross-Platform App Development
-  - Scalable UI Systems
-````
+I'm a Frontend and React Native Developer passionate about building modern, scalable, and responsive applications.
+
+Currently working on cross-platform mobile applications while continuously improving my skills in React, React Native, JavaScript, and modern frontend technologies.
+
+* 🔭 Currently working as **React Native Frontend Developer Intern**
+* 📱 Building Android & iOS Applications
+* 🌱 Learning Backend Development & System Design
+* 💡 Interested in Mobile Development, UI/UX and Performance Optimization
+* 🤝 Open to Internship and Full-Time Opportunities
+* ⚡ I enjoy turning ideas into real-world products
 
 ---
 
-## 🧠 TECH MATRIX
+# 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,reactnative,tailwind,nodejs,mysql,cpp,c,python,git,github,vscode,androidstudio&perline=6" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,reactnative,tailwind,bootstrap,nodejs,express,mysql,firebase,git,github,vscode,androidstudio,c,cpp,python&perline=6"/>
+
 </p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+# 🚀 Featured Projects
 
-```diff
-+ Kodex IT Solutions (Live Client Project)
-  → Responsive Business Website
-  → Deployment + Domain Integration
+### 🏢 Kodex IT Solutions
 
-+ Sunbird Education Centre
-  → Live Client Website System
-  → Mobile Responsive UI
-
-+ Rural Health Connect
-  → Telemedicine Platform
-  → React + Firebase + PWA
-```
+* Responsive Business Website
+* Performance Optimized
+* SEO Friendly
+* Domain & Deployment
 
 ---
 
-## 📱 CURRENT EXPERIENCE
+### 🎓 Sunbird Education Centre
 
-```yaml
-role: React Native Frontend App Developer Intern
-platforms:
-  - Android
-  - iOS
-focus:
-  - UI Development
-  - API Integration
-  - Reusable Components
-  - App Optimization
-```
+* Educational Institute Website
+* Mobile Responsive
+* Modern UI
+* Optimized User Experience
 
 ---
 
-## 📊 LIVE ANALYTICS
+### 🩺 Rural Health Connect
+
+* Telemedicine Platform
+* React + Firebase
+* Progressive Web App
+* Authentication & Cloud Database
+
+---
+
+### 📱 Student ERP Mobile Application
+
+* React Native
+* API Integration
+* Attendance
+* Notifications
+* Student Dashboard
+* Cross Platform
+
+---
+
+# 💼 Experience
+
+### React Native Frontend Developer Intern
+
+**Responsibilities**
+
+* Developing reusable UI components
+* REST API Integration
+* State Management
+* Performance Optimization
+* Android & iOS Development
+* Bug Fixing & Feature Development
+
+---
+
+# 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ambuj-dixit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <img src="https://streak-stats.demolab.com?user=ambuj-dixit&theme=tokyonight&hide_border=true&background=00000000" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ambuj-dixit&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ambuj-dixit&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ambuj-dixit&theme=tokyo-night&bg_color=00000000&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ambuj-dixit&theme=tokyo-night&hide_border=true"/>
+
 </p>
 
 ---
 
-## 🧠 PERFORMANCE CORE
+# 🏆 Achievements
+
+* 🥈 1st Runner-Up in National Level Hackathon
+* 🏆 Winner in Technology & Innovation Competitions
+* 📱 Built Multiple Production Ready Mobile Applications
+* 🌐 Developed and Deployed Client Websites
+* 💻 Active Open Source & GitHub Contributor
+
+---
+
+# 📈 Current Focus
 
 ```text
-Frontend Development    ██████████ 95%
-React Native Apps       █████████░ 88%
-UI/UX Engineering       █████████░ 90%
-Problem Solving         ████████░░ 85%
+✔ React Native Development
+✔ Frontend Engineering
+✔ Mobile App Performance
+✔ Clean Architecture
+✔ REST API Integration
+✔ Modern UI/UX
+✔ Cross Platform Development
 ```
 
 ---
 
-## 🏆 ACHIEVEMENTS
-
-* 🥈 1st Runner-Up in National-Level Hackathons
-* 🏆 Winner in Tech Idea & Innovation Competitions
-* 🚀 Built and deployed real-world client projects
-* 📱 Developing Android & iOS applications with React Native
-
----
-
-## 🌐 CONNECT
+# 📫 Connect With Me
 
 <p align="center">
-  <a href="mailto:ambujdixit666@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ambuj-dixit-pr95612">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-  </a>
-  <a href="https://github.com/ambuj-dixit">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github" />
-  </a>
+
+<a href="mailto:ambujdixit666@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ambuj-dixit-pr95612">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/ambuj-dixit">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0f172a&height=120&section=footer" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f172a,100:2563EB&section=footer"/>
+
 </p>
-```

@@ -1,151 +1,182 @@
-# <p align="center">Hi 👋, I'm Ambuj Dixit</p>
-
-<h3 align="center">
-Frontend & React Native Developer from India
-</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=30&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=1000&lines=Ambuj+Dixit;Software+Engineer;Frontend+%26+React+Native+Developer;Building+Scalable+Web+%26+Mobile+Applications;Clean+Architecture+%7C+Performance+%7C+UI%2FUX;Always+Learning+%7C+Always+Building" />
+</p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=2500&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Frontend+Developer;React+Native+Developer;Building+Modern+Web+%26+Mobile+Applications;Clean+Code+%7C+Performance+%7C+UI%2FUX" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0EA5E9&height=180&section=header&text=AMBUJ%20DIXIT&fontColor=FFFFFF&fontSize=38&animation=fadeIn&fontAlignY=38" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ambuj-dixit&style=for-the-badge&color=0EA5E9" />
+  <img src="https://img.shields.io/github/followers/ambuj-dixit?style=for-the-badge&logo=github&color=020617" />
 </p>
 
 ---
 
-# 💫 About Me
+# ⚡ SYSTEM INITIALIZATION
 
-I'm a Frontend and React Native Developer passionate about building modern, scalable, and responsive applications.
+```yaml
+name: Ambuj Dixit
+role: Software Engineer
 
-Currently working on cross-platform mobile applications while continuously improving my skills in React, React Native, JavaScript, and modern frontend technologies.
+specialization:
+  - Frontend Development
+  - React Native Development
+  - Cross-Platform Mobile Applications
+  - Responsive Web Development
 
-* 🔭 Currently working as **React Native Frontend Developer Intern**
-* 📱 Building Android & iOS Applications
-* 🌱 Learning Backend Development & System Design
-* 💡 Interested in Mobile Development, UI/UX and Performance Optimization
-* 🤝 Open to Internship and Full-Time Opportunities
-* ⚡ I enjoy turning ideas into real-world products
+current_focus:
+  - Clean Architecture
+  - API Integration
+  - Performance Optimization
+  - UI Engineering
 
----
-
-# 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,reactnative,tailwind,bootstrap,nodejs,express,mysql,firebase,git,github,vscode,androidstudio,c,cpp,python&perline=6"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-### 🏢 Kodex IT Solutions
-
-* Responsive Business Website
-* Performance Optimized
-* SEO Friendly
-* Domain & Deployment
-
----
-
-### 🎓 Sunbird Education Centre
-
-* Educational Institute Website
-* Mobile Responsive
-* Modern UI
-* Optimized User Experience
-
----
-
-### 🩺 Rural Health Connect
-
-* Telemedicine Platform
-* React + Firebase
-* Progressive Web App
-* Authentication & Cloud Database
-
----
-
-### 📱 Student ERP Mobile Application
-
-* React Native
-* API Integration
-* Attendance
-* Notifications
-* Student Dashboard
-* Cross Platform
-
----
-
-# 💼 Experience
-
-### React Native Frontend Developer Intern
-
-**Responsibilities**
-
-* Developing reusable UI components
-* REST API Integration
-* State Management
-* Performance Optimization
-* Android & iOS Development
-* Bug Fixing & Feature Development
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ambuj-dixit&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ambuj-dixit&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ambuj-dixit&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 Achievements
-
-* 🥈 1st Runner-Up in National Level Hackathon
-* 🏆 Winner in Technology & Innovation Competitions
-* 📱 Built Multiple Production Ready Mobile Applications
-* 🌐 Developed and Deployed Client Websites
-* 💻 Active Open Source & GitHub Contributor
-
----
-
-# 📈 Current Focus
-
-```text
-✔ React Native Development
-✔ Frontend Engineering
-✔ Mobile App Performance
-✔ Clean Architecture
-✔ REST API Integration
-✔ Modern UI/UX
-✔ Cross Platform Development
+status: Online 🟢
 ```
 
 ---
 
-# 📫 Connect With Me
+# 🧠 TECH MATRIX
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,reactnative,nodejs,express,mysql,mongodb,firebase,tailwind,bootstrap,git,github,vscode,androidstudio,cpp,c,python&perline=7" />
+</p>
+
+---
+
+# 🚀 FEATURED PROJECTS
+
+```diff
++ Student ERP Mobile Application
+  → React Native
+  → Attendance Management
+  → Push Notifications
+  → REST API Integration
+
++ Kodex IT Solutions
+  → Responsive Business Website
+  → SEO Optimized
+  → Production Deployment
+
++ Sunbird Education Centre
+  → Educational Platform
+  → Mobile Responsive UI
+  → Modern User Experience
+
++ Rural Health Connect
+  → Telemedicine Platform
+  → React + Firebase
+  → Progressive Web Application
+```
+
+---
+
+# 📱 CURRENT EXPERIENCE
+
+```yaml
+role: React Native Frontend Developer Intern
+
+platforms:
+  - Android
+  - iOS
+
+focus:
+  - UI Development
+  - API Integration
+  - State Management
+  - Reusable Components
+  - Performance Optimization
+  - Feature Development
+```
+
+---
+
+# 📊 LIVE ANALYTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ambuj-dixit&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img src="https://streak-stats.demolab.com?user=ambuj-dixit&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ambuj-dixit&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ambuj-dixit&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ambuj-dixit&theme=tokyo-night&hide_border=true&bg_color=00000000" />
+</p>
+
+---
+
+# 📈 DEVELOPER METRICS
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ambuj-dixit&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ambuj-dixit&theme=tokyonight&utcOffset=5.5" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ambuj-dixit&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ambuj-dixit&theme=tokyonight" />
+</p>
+
+---
+
+# 🏆 GITHUB TROPHIES
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ambuj-dixit&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=15" />
+</p>
+
+---
+
+# 🧠 CURRENT STATUS
+
+```text
+██████████████████████████████████
+
+🟢 ONLINE
+
+✓ Building Production Applications
+✓ React Native Development
+✓ Frontend Engineering
+✓ REST API Integration
+✓ Clean Architecture
+✓ Performance Optimization
+
+██████████████████████████████████
+```
+
+---
+
+# 🏆 ACHIEVEMENTS
+
+- 🥈 1st Runner-Up — National Level Hackathon
+- 🏆 Winner — Technology & Innovation Competition
+- 🚀 Delivered Production Client Projects
+- 📱 Building Android & iOS Applications
+- 💡 Passionate About Modern UI & Performance
+
+---
+
+# 🌐 CONNECT
 
 <p align="center">
 
 <a href="mailto:ambujdixit666@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
 
 <a href="https://www.linkedin.com/in/ambuj-dixit-pr95612">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 
 <a href="https://github.com/ambuj-dixit">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </p>
@@ -153,7 +184,11 @@ Currently working on cross-platform mobile applications while continuously impro
 ---
 
 <p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f172a,100:2563EB&section=footer"/>
+---
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0EA5E9&height=180&section=footer" />
 </p>
